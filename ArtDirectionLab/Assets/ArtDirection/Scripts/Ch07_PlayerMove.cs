@@ -1,4 +1,4 @@
-// 유니티 게임 공간 설계와 연출 7장
+// 유니티 게임 공간 디렉팅 7장
 // Assets/ArtDirection/Scripts에 넣고 Ch07_Player에 연결한다.
 // Play를 누른 뒤 Game 뷰를 클릭하고 조작한다.
 // W/S는 전진·후진, A/D는 좌우 이동, Q/E는 좌우 회전이다.
